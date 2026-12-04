@@ -10,6 +10,8 @@ class OpenRouterProvider:
          model=model,
          messages=messages,
          tools=tools or [],
+         parallel_tool_calls=False, # 1 call
+         stream=False,
       )
 
       return response
