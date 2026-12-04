@@ -30,4 +30,4 @@ class ToolRegistry:
       if name not in self._tools:
         raise ValueError(f"Unknown tool: {name}")
 
-   return self._tools[name]["handler"](**arguments) 
+      return self._tools[name]["handler"](**arguments) 

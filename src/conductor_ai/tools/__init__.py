@@ -33,3 +33,5 @@ def create_default_registry():
          }
       }
    )
+
+   return registry
