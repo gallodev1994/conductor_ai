@@ -36,9 +36,9 @@ Rather than relying on a high-level agent framework, Conductor AI aims to provid
 
 * [ x ] Provider abstraction and additional providers.
 
-* [ ] Tool calling and execution policies.
+* [ x ] Tool calling and execution policies.
 
-* [ ] Execution limits and error handling.
+* [ x ] Execution limits and error handling.
 
 * [ ] Model benchmarking and cost analysis.
 
