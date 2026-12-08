@@ -22,5 +22,5 @@ class OpenRouterProvider:
    def __enter__(self):
       return self
 
-   def __exit__(self, exec_value, traceback):
+   def __exit__(self, exec_type, exec_value, traceback):
       self.close()

@@ -1,5 +1,6 @@
 import os
 
+# You can set with avaiable MODEL in openrouter
 MODEL = "deepseek/deepseek-chat-v3.1"
 
 def get_api_key():

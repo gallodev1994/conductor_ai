@@ -1,5 +1,5 @@
-from .llm import ask_model
-from .trace import trace
+from ..llm.client import ask_model
+from ..utils.trace import trace
 import json
 
 class Harness:
