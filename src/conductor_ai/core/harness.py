@@ -2,7 +2,7 @@ from ..llm.client import ask_model
 from ..utils.trace import trace
 import json
 
-class Harness:
+class  Harness:
    def __init__(
       self,
       client,

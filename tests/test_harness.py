@@ -1,8 +1,9 @@
-from conductor_ai.harness import Harness
+from conductor_ai.core.harness import Harness
 
 class FakeMessage:
-   def __init__(self,content):
+   def __init__(self,content, tool_calls=None):
       self.content = content
+      self.tool_calls = tool_calls
 
 class FakeChoise:
    def __init__(self,message):
@@ -13,12 +14,23 @@ class FakeResponse:
       self.choices = [FakeChoise(FakeMessage(content))]
 
 class FakeChat:
-   def send(seld, **kwargs):
+   def send(self, **kwargs):
       return FakeResponse("Hello I'm Fake LLM")
 
 class FakeClient:
    def __init__(self):
       self.chat = FakeChat()
+
+   def generate(self, model: str, messages: list, tools=None):
+      response = self.chat.send(
+         model=model,
+         messages=messages,
+         tools=tools or [],
+         parallel_tool_calls=False, # 1 call
+         stream=False,
+      )
+
+      return response
 
 
 def test_harness_return_model_response():
